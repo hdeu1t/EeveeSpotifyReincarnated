@@ -29,7 +29,7 @@ env:
 
 jobs:
   inject:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     permissions:
       contents: write
     steps:
